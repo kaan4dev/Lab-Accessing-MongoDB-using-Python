@@ -8,24 +8,6 @@ This repository demonstrates basic operations for accessing and manipulating Mon
 - **mongo_query.py**: Inserts a document into a collection and prints all documents in the collection.
 - **mongo_practice.py**: Inserts multiple documents to illustrate MongoDB concepts and prints them.
 
-## Prerequisites
-
-- Python 3.x
-- `pymongo` library (`pip install pymongo`)
-- Access to a running MongoDB server
-
-## Usage
-
-1. Ensure your MongoDB server is running and accessible.
-2. Update the connection parameters (`user`, `password`, `host`) in the scripts if necessary.
-3. Run any of the scripts using Python:
-
-    ```bash
-    python mongo_connect.py
-    python mongo_query.py
-    python mongo_practice.py
-    ```
-
 ## Script Details
 
 ### mongo_connect.py
